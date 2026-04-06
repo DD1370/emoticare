@@ -68,33 +68,33 @@ function App() {
 
         {appState === 'welcome' && (
           <div className="max-w-3xl mx-auto">
-            <div className="bg-white rounded-2xl shadow-xl p-8 md:p-12">
+            <div className="bg-gradient-to-br from-cyan-50 via-white to-blue-50 rounded-3xl shadow-2xl p-8 md:p-12 transform transition-transform hover:scale-[1.02]">
               <h2 className="text-3xl font-bold text-gray-900 mb-4">Welcome to Your Stress Assessment</h2>
               <p className="text-gray-600 mb-6 leading-relaxed">
                 This confidential assessment uses machine learning to analyze your responses and predict your current stress levels. Based on your results, you'll receive:
               </p>
               <ul className="space-y-3 mb-8">
                 <li className="flex items-start">
-                  <span className="bg-blue-100 text-blue-600 rounded-full w-6 h-6 flex items-center justify-center mr-3 mt-0.5 flex-shrink-0">✓</span>
+                  <span className="bg-cyan-100 text-cyan-700 rounded-full w-6 h-6 flex items-center justify-center mr-3 mt-0.5 flex-shrink-0">✓</span>
                   <span className="text-gray-700">Detailed analysis of your physical, emotional, and cognitive stress levels</span>
                 </li>
                 <li className="flex items-start">
-                  <span className="bg-blue-100 text-blue-600 rounded-full w-6 h-6 flex items-center justify-center mr-3 mt-0.5 flex-shrink-0">✓</span>
+                  <span className="bg-cyan-100 text-cyan-700 rounded-full w-6 h-6 flex items-center justify-center mr-3 mt-0.5 flex-shrink-0">✓</span>
                   <span className="text-gray-700">Personalized coping strategies based on your stress level</span>
                 </li>
                 <li className="flex items-start">
-                  <span className="bg-blue-100 text-blue-600 rounded-full w-6 h-6 flex items-center justify-center mr-3 mt-0.5 flex-shrink-0">✓</span>
+                  <span className="bg-cyan-100 text-cyan-700 rounded-full w-6 h-6 flex items-center justify-center mr-3 mt-0.5 flex-shrink-0">✓</span>
                   <span className="text-gray-700">Professional resources and support options if needed</span>
                 </li>
               </ul>
-              <div className="bg-blue-50 border-l-4 border-blue-600 p-4 mb-8">
-                <p className="text-sm text-blue-900">
+              <div className="bg-cyan-50 border-l-4 border-cyan-300 p-4 mb-8 rounded-lg">
+                <p className="text-sm text-cyan-900">
                   <strong>Note:</strong> This assessment takes about 3-5 minutes to complete. Your responses are confidential.
                 </p>
               </div>
               <button
                 onClick={handleStartAssessment}
-                className="w-full bg-blue-600 text-white py-4 rounded-xl font-semibold text-lg hover:bg-blue-700 transition-all shadow-lg hover:shadow-xl"
+                className="w-full bg-cyan-600 text-white py-4 rounded-2xl font-semibold text-lg hover:bg-cyan-700 transition-all shadow-lg hover:shadow-xl"
               >
                 Start Assessment
               </button>
