@@ -39,3 +39,22 @@ export interface Question {
   weight: number;
   options:string[];
 }
+
+export interface ChatMessage {
+  id: string;
+  role: 'user' | 'assistant';
+  content: string;
+}
+
+export interface LifestyleData {
+  userId: string;
+  age: number;
+}
+
+export interface JournalEntry {
+  id?: string;
+  userId?: string;
+  entryDate: string;
+  moodScore: number;
+  content: string;
+}
